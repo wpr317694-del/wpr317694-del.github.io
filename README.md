@@ -5,3 +5,5 @@
 - `index.html` 首页
 - `assets/css` 样式
 - `assets/img` 图片等静态资源
+- `templates/` 静态模板：简历、作品集、博客列表、文章详情、链接导航、项目落地页
+- `404.html` 404 页
