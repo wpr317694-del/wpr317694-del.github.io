@@ -8,14 +8,12 @@ profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>Roger</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 announcements:
-  enabled: true # includes a list of news items
+  enabled: false # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: 5 # leave blank to include all the news in the `_news` folder
 
@@ -27,4 +25,4 @@ latest_posts:
 
 你好，我是 Roger。
 
-这里是我的个人主页，放我的项目、博客和简历。内容正在完善中。
+这里是我的个人主页，会在博客里写工程、代码和 AI Agent 的笔记。
