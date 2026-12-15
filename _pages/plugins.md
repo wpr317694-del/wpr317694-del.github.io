@@ -1,39 +1,39 @@
 ---
 layout: page
-title: plugins
+title: 插件
 permalink: /plugins/
 nav: false
-description: featured and bundled plugin ecosystem catalog for al-folio v1.x
+description: al-folio v1.x 的精选与内置插件目录
 ---
 
-`al-folio` `v1.x` is a starter with plugin-owned runtime features.
-This page lists plugins recognized in the ecosystem catalog (`_data/featured_plugins.yml`).
+`al-folio` `v1.x` 是一个由插件提供运行时功能的起步模板。
+本页列出生态目录中收录的插件 (`_data/featured_plugins.yml`).
 
-## Naming convention
+## 命名约定
 
-- Theme-coupled plugins:
-  - repo: `al-folio-<feature>`
-  - gem/plugin id: `al_folio_<feature>`
-- Reusable plugins:
-  - repo: `al-<feature>` or neutral name
+- 与主题耦合的插件：
+  - 仓库： `al-folio-<feature>`
+  - gem/插件 ID： `al_folio_<feature>`
+- 可复用插件：
+  - 仓库： `al-<feature>` or neutral name
   - gem/plugin id aligned with plugin namespace
 
-Third-party non-`al-*` plugins are also eligible for featuring.
+第三方非 `al-*` 插件也可以被收录推荐。
 
-## Bundled plugins
+## 内置插件
 
 {% assign bundled_plugins = site.data.featured_plugins | where: "status", "bundled" %}
 
 <table>
   <thead>
     <tr>
-      <th>Name</th>
+      <th>名称</th>
       <th>Gem</th>
-      <th>Plugin ID</th>
-      <th>Compatibility</th>
-      <th>Owner</th>
+      <th>插件 ID</th>
+      <th>兼容性</th>
+      <th>维护者</th>
       <th>Demo</th>
-      <th>Notes</th>
+      <th>备注</th>
     </tr>
   </thead>
   <tbody>
@@ -51,24 +51,24 @@ Third-party non-`al-*` plugins are also eligible for featuring.
   </tbody>
 </table>
 
-## Featured-only plugins
+## 仅推荐插件
 
 {% assign featured_only_plugins = site.data.featured_plugins | where: "status", "featured" %}
 {% if featured_only_plugins.size == 0 %}
-There are no featured-only entries yet.
-Open a **Plugin Feature Proposal** issue if you want your plugin considered.
+暂时没有仅推荐的条目。
+如希望收录你的插件，请提交 **Plugin Feature Proposal** issue。
 {% else %}
 
 <table>
   <thead>
     <tr>
-      <th>Name</th>
+      <th>名称</th>
       <th>Gem</th>
-      <th>Plugin ID</th>
-      <th>Compatibility</th>
-      <th>Owner</th>
+      <th>插件 ID</th>
+      <th>兼容性</th>
+      <th>维护者</th>
       <th>Demo</th>
-      <th>Notes</th>
+      <th>备注</th>
     </tr>
   </thead>
   <tbody>
@@ -87,11 +87,11 @@ Open a **Plugin Feature Proposal** issue if you want your plugin considered.
 </table>
 {% endif %}
 
-## Proposing a plugin for featuring
+## 申请收录插件
 
-1. Open a **Plugin Feature Proposal** issue in this repo.
-2. Provide plugin metadata (repo URL, gem name, plugin id, compatibility, demo path, maintainer contact).
-3. Open a PR updating `_data/featured_plugins.yml`.
-4. If requesting default starter bundling, include `Gemfile` and `_config.yml` wiring updates in the same PR.
+1. 在本仓库提交 **Plugin Feature Proposal** issue。
+2. 提供插件元数据（仓库地址、gem 名称、插件 ID、兼容性、演示路径、维护者联系方式）。
+3. 提交 PR 更新 `_data/featured_plugins.yml`。
+4. 如需默认内置到起步模板，请在同一 PR 中包含 `Gemfile` 和 `_config.yml` 的配置改动。
 
-Featuring and bundling are separate maintainer decisions.
+收录推荐与内置是两个独立的维护者决定。

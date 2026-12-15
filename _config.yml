@@ -7,15 +7,13 @@ first_name: Roger
 middle_name:
 last_name:
 contact_note: >
-  You can even add a little note about which of these is the best way to reach you.
+  欢迎通过以上方式联系我。
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Roger 的个人主页
 footer_text: >
-  Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
-  Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-  Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
+  由 <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> 和 <a href="https://github.com/alshedivat/al-folio">al-folio</a> 主题驱动，托管于 <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>。
 keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your own keywords or leave empty
-lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
+lang: zh-CN # the language of your site (for example: en, fr, zh-CN, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
 
@@ -137,7 +135,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # -----------------------------------------------------------------------------
 
 blog_name: Roger # blog_name will be displayed in your blog page
-blog_description: a simple whitespace theme for academics
+blog_description: 记录工程、代码与 AI Agent 的思考
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 

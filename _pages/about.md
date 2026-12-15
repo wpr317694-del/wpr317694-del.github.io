@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: 关于
 permalink: /
 subtitle: 工程师 · 写代码，也折腾 AI Agent
 
